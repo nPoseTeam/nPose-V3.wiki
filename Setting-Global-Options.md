@@ -14,7 +14,7 @@ There are some options to set up how nPose will react in certain situations.  Th
 
 Syntax for Options:
 `OPTION|option=value[|option=value]`
-The system will accept several single entry lines or a tilde delimited list of entries all in one line.
+The system will accept several single entry lines or a delimited list of entries all in one line.
 ### 2default:
 When 2default is set to 1 nPose will work differently in two ways:
 * When all sitters stand, nPose will return to and automatically select the default pose set (as defined in the .init NC).  This returns nPose to a known first state and ready for a new session of sitters.
