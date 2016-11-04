@@ -7,7 +7,7 @@ Adding a second seat to the nPose object is very simple.  Follow these instructi
 **_(We are allowed to use the same animation for both seats.)_**
 
 When Utilities/Admin/Adjust is clicked a second Adjuster will be rezzed, one for each sitter.
-Change seats to move your Avatar to this second seat.  This can be done by adding another Utility notecard to the build (found in the nPose release folder in your inventory) called "BTN:Utilities:ChangeSeat-".
+Change seats to move your Avatar to this second seat.  This can be done by adding another Utility notecard to the build (found in the nPose release folder in your inventory) called "BTN:Utilities:ChangeSeat{seated}".
 
 Edit this adjuster and move your Avatar as described before to position this Avatar in the desired position.
 Copy the line in local and replace that second line in the SET:Meditate notecard.

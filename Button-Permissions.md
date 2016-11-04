@@ -11,13 +11,14 @@ For each button inside the menu a button permission can be set. The permission i
 Operators may be surrounded by spaces
 ## KEYWORDS (case insensitive)
 
-| Keyword          | Description                            |
-|------------------|----------------------------------------|
-| `owner`          | checks if the user is the object owner |
-| `group`          | checks if the active group of the user is equal to the group of the object |
-| `seated`         | checks if the user is seated           |
-| any integer      | counts as a seatNumber: checks if the user is sitting on the seat with the specified number |
-| any other string | counts as a permission registered by a plugin, see [[User Defined Permission]] |
+| Keyword                           | Description                            |
+|-----------------------------------|----------------------------------------|
+| `owner`                           | checks if the user is the object owner |
+| `group`                           | checks if the active group of the user is equal to the group of the object |
+| `seated`                          | checks if the user is seated           |
+| any integer                       | counts as a seatNumber: checks if the user is sitting on the seat with the specified number |
+| any string that begins with a "@" | is a macro, which gets recursivly parsed |
+| any other string                  | counts as a permission registered by a plugin, see [[User Defined Permission]] |
 
 ## Examples:
 
@@ -38,6 +39,6 @@ The button is shown to anybody who sits and also to the object owner.
 
 ##Hints
 
-- you can add a button permission to the root menu. For example: `BTN{owner}`
+- you can add a button permission to the root menu. For example: `SET{owner}`
 - Button Permissions are inheritable
 - Button Permissions must be the last thing to appear in NC name.  They cannot appear in the middle somewhere.

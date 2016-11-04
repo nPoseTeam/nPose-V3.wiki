@@ -1,15 +1,18 @@
 This document assumes that you have a basic understanding of editing and adjusting objects in world.
 This document also assumes that you have unpacked nPose Release and can be found in your inventory.  If not, the latest release can be found either on marketplace for free or at nPose HQ.
 
-To make the most simple object animate an Avatar when seated, rez this object in world and add the following items from nPose release to the contents, found in the nPose Release 2.0 distribution:
-* Adjuster
-* nPose Core
-* nPose Dialog
-* nPose Menu
-* nPose NC Reader
-* nPose SAT/NOTSAT handle
-* nPose Slave
-* BTN:Utilities:Admin-{owner}
+To make the most simple object animate an Avatar when seated, rez this object in world and add the following items from nPose release to the contents, found in the nPose Release 3.0 distribution:
+* object: Adjuster
+* script: nPose Core
+* script: nPose Dialog
+* script: nPose Menu
+* script: nPose NC Reader
+* script: nPose Event Handler
+* script: nPose Slave
+* notecard: SET:Utilities:Admin:Adjust
+* notecard: SET:Utilities:Admin:PosDump
+* notecard: SET:Utilities:Admin:StopAdjust
+* notecard: SET:Utilities:Admin{owner}
 
 Once this is done the object will function with a menu.  Click the object and a dialog menu will pop up on your viewer screen.  We cannot sit our object however.  We will need to add a couple more things to allow us to sit.
 
@@ -23,7 +26,7 @@ Save this notecard and add it to the contents of the object.
 
 Now this object will be functional and anyone can sit this object.
 
-To discover what nPose is now capable of, click for menu and see a button named "Meditate" derived from the notecard name we just added.  We also see the "Utilities" button derived from the notecard we originally added to the object contents.
+To discover what nPose is now capable of, click for menu and see a button named "Meditate" derived from the notecard name we just added.  We also see the "Utilities" button derived from the notecards we originally added to the object contents.
 
 It is possible that the position of our Avatar is correct but not likely.  The following notes will tell you how to adjust the position and rotation of the seated Avatar:
 * Click the nPose object for menu.

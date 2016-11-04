@@ -1,3 +1,5 @@
+TODO:@Leona:Rewrite this
+
 User Defined Permissions (UDP) is an extension of the [[Button Permissions]], which allows all scripts to register their own button permissions which are than handled by the menu script.
 To do so, the menu have to know 3 things:
 

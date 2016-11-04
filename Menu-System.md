@@ -1,3 +1,5 @@
+TODO:@Howard: Could you rewrite it?
+
 The menu is made from notecard names that begin with three specific key words.  Each key word denotes something a bit different to nPose but the all make up the menu.  Begin notecard name with one of the key words (depending on the purpose), followed by a colon as separator, and menu button name at the end.  All notecards within the build beginning with these key words will be used to create menu buttons.
 
 The three key words are as follows:

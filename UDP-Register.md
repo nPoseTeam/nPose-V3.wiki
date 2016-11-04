@@ -19,6 +19,9 @@ UDP within this list will not be registered.
 | owner           | built-in |
 | group           | built-in |
 | seated          | built-in |
+| occupied        | internal use |
+| ownseat         | internal use |
+| @*              | used for macros |
 
 ## How to register a new UDP name
 There is no need to register a UDP name if you do not want to give your scripts away. In such cases simply prefix your UDP name with `my`.

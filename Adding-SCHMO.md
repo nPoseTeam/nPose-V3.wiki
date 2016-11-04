@@ -1,8 +1,8 @@
-SCHMO allows us to modify a seat in memory from a notecard.  The seats must already be setup with a normal SET type notecard with ANIM lines, then nPose will modify the seat for the menu user only.
+SCHMO allows us to modify a seat in memory from a notecard.  The seats must already be setup with ANIM lines, then nPose will modify the seat for the menu user only.
 
 SCHMO works for single sitter modifications.  All seats can have a SCHMO line in a single notecard but only the menu user will change.
 
-For example we can use the following notecard for our DEFAULT:Meditate notecard:
+For example we can use the following notecard for our SET:Meditate notecard:
 
   `ANIM|meditation|<0.70354, 0.68508, 0.80000>|<0.00001, 0.00000, -135.00040>|`
 

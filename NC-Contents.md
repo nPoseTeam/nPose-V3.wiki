@@ -7,19 +7,23 @@ There are several key words that nPose is looking for when processing lines with
 * [PAUSE](#pause)
 * [SATMSG](#satmsg)
 * [NOTSATMSG](#notsatmsg)
+* [PULGINMENU](#pluginmenu)
+* [DEFAULTCARD](#defaultcard)
+* [OPTION](#option)
+* [UDPBOOL](#udpbool-udplist)
+* [UDPLIST](#udpbool-udplist)
+* [MACRO](#macro)
+* [MENUPROMT](#menuprompt)
 
 Key words are always all capital letters.
 
-_NOTE:  FOR NOTES OR ANNOTATIONS WITHIN THE NOTECARD, BEST PRACTICE IS TO BEGIN THESE LINES WITH THE POUND SIGN (#).  DOING THIS WILL HELP NPOSE TO RUN FASTER._
+_NOTE:  FOR NOTES OR ANNOTATIONS WITHIN THE NOTECARD, BEST PRACTICE IS TO BEGIN THESE LINES WITH THE POUND SIGN (#).
 
 ### ANIM
 The syntax is as follows:
-* `ANIM|animation|<0,0,0>|<0,0,0>[|facial[|seat name]]`
+* `ANIM|animationName|<0,0,0>|<0,0,0>[|facial[|seat name]]`
 
 The syntax is written this way because there are 4 required elements (keyword, animation, position vector, and and rotation vector) and the other elements are optional.
-
-1. _NOTE:  ANIM lines are only supported within DEFAULT and SET notecard types.  They will not be processed from within a BTN type notecard._
-2. _NOTE:  SET and DEFAULT notecard types will process lines with any and all of the above listed keywords._
 
 The position vector is an offset to the prim that the slave script is located in.
 A line beginning with the key word ANIM will let the core know the rest of the line will contain information to animate and position an Avatar.  More importantly, the use of this keyword is to tell nPose to setup all the seats you will need in this pose set.  Similar to the notecard names, the core is expecting to see an element separator.  In the menu names the separator is the colon but inside the notecard the separator is the vertical bar.  The information we need to give the core within a line beginning with the key word ANIM consists of the following:
@@ -115,4 +119,66 @@ The syntax is as follows:
 
 NOTSATMSG lines are exactly the same as SATMSG lines with the exception that NOTSAGMSG lines run when someone is no long in that particular seat or the pose set is changed.
 
-NOTE:  SATMSG and NOTSATMSG lines can now be used in BTN type notecards as long as the 'optional' seat# is used.  nPose needs this seat# information to correctly associate them with a particular seat.
+TODO:@Howard: Please rephrase it (we don't have BTN type notecards anymore) NOTE:  SATMSG and NOTSATMSG lines can now be used in BTN type notecards as long as the 'optional' seat# is used.  nPose needs this seat# information to correctly associate them with a particular seat.
+
+### PLUGINMENU
+The syntax is as follows:
+* `PLUGINMENU|pluginName|[pluginMenuParameters[|pluginActionParameters]]`
+
+pluginName: the unique name of the plugin. Build in plugins are: npose_changeseat, npose_unsit, npose_pickseat, npose_offset
+pluginMenuParameters: plugin specific parameters for menu creation
+pluginActionParameters: plugin specific parameters for the action
+
+[TOP](NC Contents)
+
+### DEFAULTCARD
+The syntax is as follows:
+* `DEFAULTCARD|ncName`
+
+Use this command to define the default notecard. If it is set inside the .init notecard, the default nc will be run after a script reset. If you set the global option 2default=1, then the default notecard also runs when all sitters stand up (or the menu tiemes out)
+
+[TOP](NC Contents)
+
+### OPTION
+The syntax is as follows:
+* `OPTION|optionName=optionValue[|optionName=optionValue[|...]]`
+
+[TOP](NC Contents)
+
+### UDPBOOL, UDPLIST
+The syntax is as follows:
+* `UDPBOOL|udpName=udpValue[|udpName=udpValue[|...]]`
+* `UDPLIST|udpName=udpValue[|udpName=udpValue[|...]]`
+
+Defines a UDP (user defined permission)
+
+[TOP](NC Contents)
+
+### MACRO
+The syntax is as follows:
+* `MACRO|macroName=macroValue[|macroName=macroValue[|...]]`
+
+Defines a macro. Macros may be used inside permissions / menu prompt / button text / path / some menu plugins.
+
+Example 1:
+Imagine a bus with a drivers seat and several passenger seats. Passengers should be able to change the seat to any other passenger seat but not to the driver seat.
+We use a macro for "grouping" the seat to a "driver" group and a passenger group inside the `.init` notecard:
+```
+MACRO|driver=1|passenger=2~3~4~5~6~7~8~9~10~11~12
+```
+We then create a notecard with the name `SET:ChangeSeat{@passenger}` (here we use the macro inside the permission to make sure that only a passenger will see the button) and the content:
+```
+MENUPLUGIN|nPose_changeSeat|@passenger
+```
+(and here we use the macro as a parameter for the nPose_changeSeat plugin)
+
+[TOP](NC Contents)
+
+### MENUPROMPT
+The syntax is as follows:
+* `MENUPROMPT|theText`
+
+Defines the menu prompt
+
+[TOP](NC Contents)
+
