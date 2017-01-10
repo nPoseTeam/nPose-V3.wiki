@@ -9,7 +9,7 @@ There are some options to set up how nPose will react in certain situations.  Th
 |[useDisplayNames](#useDisplayNames) | bool: 0/1      | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
 |[adjustRefRoot](#adjustRefRoot)     | bool: 0/1      | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
 |[quietAdjusters](#quietAdjusters)   | bool: 0/1      | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
-|[enableEvents](#enableEvents)       | integer: Mask  | 0       | See script `nPose Event Handler` |
+|[enableEvents](#enableEvents)       | integer: Mask  | 0       | See script `nPose SAT-NOTSAT Handler` |
 
 
 Syntax for Options:
