@@ -4,7 +4,7 @@ There are some options to set up how nPose will react in certain situations.  Th
 |------------------------------------|----------------|---------|-------------|
 |[2default](#2default)               | bool: 0/1      | 0       | Change to default pose when all sitters stand or menu times out |
 |[menuonsit](#menuonsit)             | bool: 0/1      | 0       | Menu pops up automatically for each sitter when they first sit|
-|[facialExp](### facialExp)            | bool: 0/1      | 1       | Global on/off of facials for all sitters |
+|[facialExp](#facialExp)            | bool: 0/1      | 1       | Global on/off of facials for all sitters |
 |[menudist](#menudist)               | float: meters  | 30.0    | Maximum distance from the nPose build click for menu is allowed |
 |[useDisplayNames](#useDisplayNames) | bool: 0/1      | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
 |[adjustRefRoot](#adjustRefRoot)     | bool: 0/1      | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
