@@ -119,7 +119,7 @@ The syntax is as follows:
 
 NOTSATMSG lines are exactly the same as SATMSG lines with the exception that NOTSAGMSG lines run when someone is no long in that particular seat or the pose set is changed.
 
-TODO:@Howard: Please rephrase it (we don't have BTN type notecards anymore) NOTE:  SATMSG and NOTSATMSG lines can now be used in BTN type notecards as long as the 'optional' seat# is used.  nPose needs this seat# information to correctly associate them with a particular seat.
+NOTE:  SATMSG and NOTSATMSG lines can now be used in SCHMOE/SCHMO notecards as long as the 'optional' seat# is used.  nPose needs this seat# information to correctly associate them with a particular seat.
 
 ### PLUGINMENU
 The syntax is as follows:
