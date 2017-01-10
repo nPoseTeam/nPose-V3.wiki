@@ -142,6 +142,7 @@ Use this command to define the default notecard. If it is set inside the .init n
 ### OPTION
 The syntax is as follows:
 * `OPTION|optionName=optionValue[|optionName=optionValue[|...]]`
+Use this in the .init notecard to set the [Global Options](Setting Global Options).
 
 [TOP](NC Contents)
 
