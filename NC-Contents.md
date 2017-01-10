@@ -25,7 +25,7 @@ The syntax is as follows:
 
 The syntax is written this way because there are 4 required elements (keyword, animation, position vector, and and rotation vector) and the other elements are optional.
 
-The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on Global setting [adjustRefRoot]([[Setting Global Options]]).
+The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on Global setting [adjustRefRoot](Setting Global Options).
 A line beginning with the key word ANIM will let the core know the rest of the line will contain information to animate and position an Avatar.  More importantly, the use of this keyword is to tell nPose to setup all the seats you will need in this pose set.  Similar to the notecard names, the core is expecting to see an element separator.  In the menu names the separator is the colon but inside the notecard the separator is the vertical bar.  The information we need to give the core within a line beginning with the key word ANIM consists of the following:
 * Key word (vertical bar) animation name exactly (vertical bar) position vector (vertical bar) rotation vector (vertical bar) optional any facials we want to run (vertical bar) optional seat name.
 
