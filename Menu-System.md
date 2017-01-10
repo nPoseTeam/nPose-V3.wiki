@@ -17,7 +17,7 @@ IMPORTANT: PLEASE REMEMBER THAT ANY NOTECARDS NOT LISTED IN THE '.Change Menu Or
 ### Extra Notes
 New in V3.0 and above, using the Menu Order notecard can be eliminated in favor of the new feature which allows the use of comments in the notecard name.  The order of the menu buttons can be controlled by these comments.
 
-Also new in V3.0 and above there is no longer a need to use the '-' at the end of a notecard name to suppress the re-menu since all menus are now up to date when they come up on in the viewer.  This feature has been removed.
+Also new in V3.0 and above there is no longer a need to use the '-' at the end of a notecard name to suppress the re-menu since all menus are now up to date when they come up on the viewer.  This feature has been removed.
 
 There are cases where it does not make sense for some sitters to see specific menu buttons.  The nPose system allows us to limit who can see and use these specific buttons using [Button Permissions](Button Permissions).
 
