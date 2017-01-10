@@ -31,7 +31,7 @@ A line beginning with the key word ANIM will let the core know the rest of the l
 
 The animation name must match the name of the animation in the Contents tab of the edit window.  Copy/paste is the most reliable way to add the animation name.  The animation must also be in the contents of the prim.
 
-The position and rotation vectors are an offset to the position and rotation of the prim the slave script is in.  Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
+Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
 
 Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations  Call them by name.  Multiple facials can be called by separating them with the tilde "~".
 
