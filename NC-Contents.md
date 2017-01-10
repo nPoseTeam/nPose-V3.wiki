@@ -84,7 +84,7 @@ The optional 'quiet' prop will have new position reporting suppressed. This is s
 The syntax is as follows:
 * `LINKMSG|arbNum|message[|%AVKEY%[|pauseTime]]`
 
-The syntax is werittne this way to indicate that %AVKEY% and delay time are optional.
+The syntax is written this way to indicate that %AVKEY% and delay time are optional.
          
 LINKMSG lines are used to pass information to scripts that are looking to act when a specific arbNum is used.  This information is intended to extend the normal functionality of nPose in some way (many times keying a plugin to do something.
 LINKMSG lines execute as soon as they are processed from the notecard and the line information is discarded from within nPose.
