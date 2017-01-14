@@ -58,6 +58,7 @@ _NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILT
 
  seat# = number value of the seat to be replaced.  
  animation = inventory name of animation  
+ facial = any of the built in expressions found here: http://wiki.secondlife.com/wiki/Internal_Animations
  seat name = How the seat is named in the change seat menu if no one is sitting in that spot
          
 Since this function only replaces seats and does not add them there should be a DEFAULT: set defining the amount of seats available.
