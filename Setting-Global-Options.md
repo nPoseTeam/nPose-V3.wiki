@@ -4,12 +4,12 @@ There are some options to set up how nPose will react in certain situations.  Th
 |------------------------------------|----------------|---------|-------------|
 |[2default](#2default)               | bool: 0/1      | 0       | Change to default pose when all sitters stand or menu times out |
 |[menuonsit](#menuonsit)             | bool: 0/1      | 0       | Menu pops up automatically for each sitter when they first sit|
-|[facialExp](#facialexp)            | bool: 0/1      | 1       | Global on/off of facials for all sitters |
+|[facialexp](#facialexp)            | bool: 0/1      | 1       | Global on/off of facials for all sitters |
 |[menudist](#menudist)               | float: meters  | 30.0    | Maximum distance from the nPose build click for menu is allowed |
-|[useDisplayNames](#usedisplaynames) | bool: 0/1      | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
-|[adjustRefRoot](#adjustrefroot)     | bool: 0/1      | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
-|[quietAdjusters](#quietadjusters)   | bool: 0/1      | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
-|[enableEvents](#enableevents)       | integer: Mask  | 0       | See script `nPose SAT-NOTSAT Handler` |
+|[usedisplaynames](#usedisplaynames) | bool: 0/1      | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
+|[adjustrefroot](#adjustrefroot)     | bool: 0/1      | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
+|[quietadjusters](#quietadjusters)   | bool: 0/1      | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
+|[enableevents](#enableevents)       | integer: Mask  | 0       | See script `nPose SAT-NOTSAT Handler` |
 
 
 Syntax for Options:
