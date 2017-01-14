@@ -4,12 +4,12 @@ There are some options to set up how nPose will react in certain situations.  Th
 |------------------------------------|----------------|---------|-------------|
 |[2default](#2default)               | bool: 0/1      | 0       | Change to default pose when all sitters stand or menu times out |
 |[menuonsit](#menuonsit)             | bool: 0/1      | 0       | Menu pops up automatically for each sitter when they first sit|
-|[facialExp](#facialExp)            | bool: 0/1      | 1       | Global on/off of facials for all sitters |
+|[facialExp](#facialexp)            | bool: 0/1      | 1       | Global on/off of facials for all sitters |
 |[menudist](#menudist)               | float: meters  | 30.0    | Maximum distance from the nPose build click for menu is allowed |
-|[useDisplayNames](#useDisplayNames) | bool: 0/1      | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
-|[adjustRefRoot](#adjustRefRoot)     | bool: 0/1      | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
-|[quietAdjusters](#quietAdjusters)   | bool: 0/1      | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
-|[enableEvents](#enableEvents)       | integer: Mask  | 0       | See script `nPose SAT-NOTSAT Handler` |
+|[useDisplayNames](#usedisplaynames) | bool: 0/1      | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
+|[adjustRefRoot](#adjustrefroot)     | bool: 0/1      | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
+|[quietAdjusters](#quietadjusters)   | bool: 0/1      | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
+|[enableEvents](#enableevents)       | integer: Mask  | 0       | See script `nPose SAT-NOTSAT Handler` |
 
 
 Syntax for Options:
@@ -24,8 +24,8 @@ When 2default is set to 1 nPose will work differently in two ways:
 When menuonsit is set to 1 nPose will work differently as follows:
 * Each new sitter will be presented the nPose menu when they first sit.
 
-### facialExp:
-When facialExp is set to 1 nPose will work differently as follows:
+### facialexp:
+When facialexp is set to 1 nPose will work differently as follows:
 * All sitters for all pose sets with facial expressions set up will be enabled.
 
 ### menudist:
@@ -33,15 +33,15 @@ This option sets the maximum distance an Avatar can be away from the nPose build
 * This distance is the magnitude of the vector difference between the build position and the Avatar position.
 * This distance is only calculated when the build is clicked for menu and has no effect if the menu is already active.
 
-### useDisplayNames:
-When useDisplayNames is turned on, the change seats menu will display the users' display name on the button associated with the seat they occupy. Unoccupied seats will display Seat#.
+### usedisplaynames:
+When usedisplaynames is turned on, the change seats menu will display the users' display name on the button associated with the seat they occupy. Unoccupied seats will display Seat#.
 
-### adjustRefRoot:
+### adjustrefroot:
 As someone might add more and more animations and notecards to their build, they will notice it takes longer and longer for the viewer to open the edit screen.  At some point this annoyance reaches a point where it is nice to be able to move all those animations, the slave script, and the Adjuster to one of the linked prims just so that editing the notecards in the root allows the edit screen to open quicker.  In the past when this decision was made all adjustments to poses would reference the prim that the slave script resided in.  This would mean that all positions would need to be re-adjusted and saved.
-When the adjustRefRoot option is turned on, all the positions will reference the root prim thus acting like the slave script had never moved.  This option removes the need to make the decision to put the slave script in a different prim when starting the build process as it can be moved at any time without the inconvenience of re-adjusting every pose.
-Set adjustRefRoot to on will cause the root prim to be the reference for all pose adjustments. Setting adjustRefRoot to off will cause the prim that the slave script resides in to be the reference for all pose adjustments.
+When the adjustrefroot option is turned on, all the positions will reference the root prim thus acting like the slave script had never moved.  This option removes the need to make the decision to put the slave script in a different prim when starting the build process as it can be moved at any time without the inconvenience of re-adjusting every pose.
+Set adjustrefroot to on will cause the root prim to be the reference for all pose adjustments. Setting adjustRefRoot to off will cause the prim that the slave script resides in to be the reference for all pose adjustments.
 
-### quietAdjusters:
-Like the above option, quietAdjusters option is one of those options I think is very valuable.  Consider when adjusting a couples set.  First adjust position for one sitter, then change seats to the other and adjust that position.  If quietAdjusters is turned on, local chat is spammed by a line each time the adjuster is moved.  It becomes a difficult task to copy the correct line to paste into the notecard at the correct place.  In the end, it becomes much more convenient to click Pose Dump and get all the positions within the card at once (in the right order) for copy/paste.  This alone makes it much nicer to turn on quietAdjusters and not be confused about which line is the one needed.  Consider adjusting the positions in 4 notecards before saving them, with quietAdjusters turned off finding the correct line for each card would be almost impossible, but with quietAdjusters adjusters turned on and clicking Pose Dump when finished with each card then there are only 4 dumps in local to pick from.
+### quietadjusters:
+Like the above option, quietadjusters option is one of those options I think is very valuable.  Consider when adjusting a couples set.  First adjust position for one sitter, then change seats to the other and adjust that position.  If quietadjusters is turned on, local chat is spammed by a line each time the adjuster is moved.  It becomes a difficult task to copy the correct line to paste into the notecard at the correct place.  In the end, it becomes much more convenient to click Pose Dump and get all the positions within the card at once (in the right order) for copy/paste.  This alone makes it much nicer to turn on quietadjusters and not be confused about which line is the one needed.  Consider adjusting the positions in 4 notecards before saving them, with quietadjusters turned off finding the correct line for each card would be almost impossible, but with quietadjusters adjusters turned on and clicking Pose Dump when finished with each card then there are only 4 dumps in local to pick from.
 
-### enableEvents:
+### enableevents:
