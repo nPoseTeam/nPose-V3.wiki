@@ -33,7 +33,11 @@ The animation name must match the name of the animation in the Contents tab of t
 
 Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
 
-Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations  Call them by name.  Multiple facials can be called by separating them with the tilde "~".
+Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations  Call them by name.  Multiple facials can be called by separating them with the tilde "~".  To add a facial expression without a seat name, simply add it after the rotation vector as follows:
+* `ANIM|animationName|<0,0,0>|<0,0,0>|facial`
+
+To add a seat name but no facial, the seat name is expected to follow facial expression in this line and must be written as follows:
+* `ANIM|animationName|<0,0,0>|<0,0,0>||seat name`
 
 If the core sees only one line in the notecard, it will setup nPose to have only one seat and handle only one seated Avatar.  Any additional Avatars who attempt to sit will be booted off.  To allow for more seats and thus more Avatars to sit, add additional ANIM lines to the notecard with their own set of information.
 
