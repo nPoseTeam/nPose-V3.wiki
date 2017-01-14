@@ -1,6 +1,4 @@
 The menu is made from notecard names that begin with the key word SET.  Begin ALL notecard name with SET, followed by a colon as separator, and menu button name at the end.  All notecards within the build beginning with this key word will be used to create menu buttons.   
-New in V3.0 and above nPose now sorts out what it needs to do when it processes the notecard contents.  In previous versions a notecard had a key word to determine what the contents should consist of.  That is no longer the case as nPose will now handle all types of contents as it should.
-
 
 **SET:**   
 New in V3.0 and above nPose now sorts out what it needs to do when it processes the notecard contents.  In previous versions a notecard had a key word to determine what the contents should consist of.  That is no longer the case as nPose will now handle all types of contents as it should.
