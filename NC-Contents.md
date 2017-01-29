@@ -132,7 +132,9 @@ The syntax is as follows:
 * `PLUGINMENU|pluginName|[pluginMenuParameters[|pluginActionParameters]]`
 
 pluginName: the unique name of the plugin. Build in plugins are: npose_changeseat, npose_unsit, npose_pickseat, npose_offset
+
 pluginMenuParameters: plugin specific parameters for menu creation
+
 pluginActionParameters: plugin specific parameters for the action
 
 [TOP](NC Contents)
@@ -148,6 +150,7 @@ Use this command to define the default notecard. If it is set inside the .init n
 ### OPTION
 The syntax is as follows:
 * `OPTION|optionName=optionValue[|optionName=optionValue[|...]]`
+
 Use this in the .init notecard to set the [Global Options](Setting Global Options).
 
 [TOP](NC Contents)
@@ -189,3 +192,10 @@ Defines the menu prompt
 
 [TOP](NC Contents)
 
+### PLUGINCOMMAND
+The syntax is as follows:
+* `PLUGINCOMMAND|commandName|linkMessageNumber`
+
+Defines a new NC command. Should be used inside the `.init` NC only.
+
+[TOP](NC Contents)
