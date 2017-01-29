@@ -13,7 +13,7 @@ Prefix: always `SET`
 
 Button Names: whatever you want. Example: `SET:Female:sitting` will create a Button (Submenu) `Female`. Inside the `Female` Submenu you will find a Button `sitting`
 
-Permissions: If you use permissions you can hide buttons in special cases. See [Button Permissions]
+Permissions: If you use permissions you can hide buttons in special cases. See [[Button Permissions]]
 
 ### special strings
 Note: special strings can't be nested.
