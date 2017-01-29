@@ -3,7 +3,7 @@ All documentation here applies to the latest version of nPose 3.0 and beyond.
 
 ### What is new in nPose 3?
 * uses only one notecard type: `SET`. The `BTN` and `DEFAULT` Notecards are no longer necessary (and are marked as deprecated)
-* you can define your own text in the menu prompt
+* you can define your own text in the menu prompt. See [MENUPROMT](NC Contents#menuprompt)
 * Buttons/Path (NC names) may contain non-ASCII characters (workaround for the LL restriction) see [[NC Names]]
 * Buttons/Path (NC names) may contain comments (usable for Button sorting (and more)) see [[NC Names]]
 * Buttons/Path/ButtonPermissions (NC names) may contain macros (shortcuts) see [[NC Names]]
