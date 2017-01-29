@@ -35,8 +35,8 @@ SET:/*Comment2*/Button
 ```
 will generate a menu with two buttons: "Button" and "Button"
 
-#### BASE64 encoding
-NC names can't contain any char, so it is impossible to use umlauts or any UFT chars inside the name. As a workaround you may use them as a BASE64 encoded string. The BASE64 encoded string have to be enclosed in `/$` and `$/`. They can be used in Button Names and they are part of it. Inside the menu the string will be decoded.
+#### BASE64 encoded string
+NC names can't contain any char, so it is impossible to use umlauts or any UFT chars inside the name. As a workaround you may use a BASE64 encoded string. The BASE64 encoded string have to be enclosed in `/$` and `$/`. It can be used in Button Names and it becomes part of it. Inside the menu the string will be decoded.
 
 Example:
 ```
