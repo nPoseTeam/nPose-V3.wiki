@@ -38,12 +38,14 @@ will generate a menu with two buttons: "Button" and "Button"
 #### BASE64 encoded string
 NC names can't contain any char, so it is impossible to use umlauts or any UFT chars inside the name. As a workaround you may use a BASE64 encoded string. The BASE64 encoded string have to be enclosed in `/$` and `$/`. It can be used in Button Names and it becomes part of it. Inside the menu the string will be decoded.
 
-Example:
+Example1:
 ```
 SET:M/$w7w=$/nchen
-SET:/$8J2VrfCdlprwnZaZ8J2WmfCdlpTwnZaTDQo=$/
+SET:I /$4p2k$/ nPose
 ```
-will generate the Buttons "München" and "𝕭𝖚𝖙𝖙𝖔𝖓" 
+will generate the Buttons "München" and "I ❤ nPose".
+
+Note: Please keep in mind that some UFT chars are using up to 4 Bytes and the amount of bytes for each Button is limited to 24Bytes (LSL Limitation). Additionally nPose also needs one or more Bytes to work correctly. That means that in the worst case the button name will be truncated to 5 (or fewer) characters.
 
 #### Macros
 Macros have to be enclosed by `/@` and `@/`. Whenever the menu is created, the macro gets recursively parsed. It can be used inside Button Names and Permissions (and the MENUPROMP and some Menu plugins). If used inside a Button Name it becomes part of it. The value of a macro has to be defined using the [MACRO](NC-Contents#macro) command.
