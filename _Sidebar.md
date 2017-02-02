@@ -13,6 +13,7 @@
   * [[NC Contents]]
   * [[Utility Notecards]]
   * [[Menu System]]
+    * [[NC Names]]
     * [[Button Permissions]]
     * [[User Defined Permission]]
       * [[UDP Register]]
