@@ -23,11 +23,6 @@ All documentation here applies to the latest version of nPose 3.0 and beyond.
 No. We provide an tool called `UpdateTool nPose 2 to nPose 3` that should help you with the upgrade process. 
 
 ### Should I upgrade existing nPose 2 objects to nPose 3?
-If you are currently satisfied with your nPose 2 object there is no need to upgrade to nPose 3. We will do bug fixing in nPose 2. But don't expect any new features for nPose 2.
+Absolutely upgrade.  The process is very easy and nPose 3 offers bug fixes as well as many new features which will allow your build to grow in ways nPose 2 could never allow.  The performance of nPose 3 exceeds that of nPose 2 in many ways.
 
-### Should I use nPose 3.0 in my new builds?
-* if you use nPose only to play your 300+ animations, then stay with nPose 2.
-* in nPose 3 Menus will have a noticeable slower response time. This is per design. If you can't accept that, then stay with nPose 2.
-* nPose 2 is stable and mature. Backward compatibility was always high priority. With nPose 3 we want to go a more progressive way. If you can't accept that, then stay with nPose 2. 
 
-In all other cases: Of course! Use it.
