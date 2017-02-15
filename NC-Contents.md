@@ -2,7 +2,8 @@ There are several key words that nPose is looking for when processing lines with
 * [ANIM](#anim)
 * [SCHMO](#schmo-and-schmoe)
 * [SCHMOE](#schmo-and-schmoe)
-* [PROP](#prop)
+* [PROP](#prop-prop-script-v010)
+* [PROPDIE](#propdie-prop-script-v010)
 * [LINKMSG](#linkmsg)
 * [PAUSE](#pause)
 * [SATMSG](#satmsg)
@@ -70,7 +71,8 @@ Since this function only replaces seats and does not add them there should be a 
 
 [TOP](NC Contents)
 
-### PROP
+### PROP (prop script <=V0.10)
+This command works only for the prop script v0.10 and older.
 The syntax is as follows:
 * `PROP|propName|<0,0,0>|<0,0,0>[|explicit|[quiet]]`
 
@@ -84,6 +86,50 @@ The syntax for explicit die command:
 * `PROP|propName|propName=die`
 
 The optional 'quiet' prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move (new in V2.01).
+
+### PROP (prop script >=V1.00)
+This command works only if you use the prop script V1.00 or newer.
+The syntax is as follows:
+* `PROP|propName|<0,0,0>|<0,0,0>[|groupNumber|[quiet]]`
+
+`propName`: string, the name of the object you want to rez.<br />
+`propPosition`: vector, position is an offset referenced from the prim that the core script is in. The position vector can be anywhere within a sim the owner has permissions to build.<br />
+`propRotation`: vector (euler, degrees), rotation is an offset referenced from the prim that the core script is in.<br />
+`groupNumber`: integer (0-63), default: 0, a freely chosen number. specialty: Props with the groupNumber 0 will die whenever the default NC or a NC with an ANIM command is read.<br />
+`quiet`: string, prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move.<br />
+ 
+The syntax is written this way to indicate that groupNumber and also quiet are optional.
+
+_NOTE: For nPose control of props, props must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner._
+
+
+[TOP](NC Contents)
+
+### PROPDIE (prop script >=V1.00)
+This command works only if you use the prop script V1.00 or newer.
+The syntax is as follows:
+* `PROPDIE[|propNamesList[|propGroupsList]]`
+
+propNamesList: a comma separated list of names. You may use the asterisk as a wildcard. If you don't provide a propNamesList, all props are targeted
+propGroupsList: a comma separated list of group numbers. If you don't provide a propNamesList, all propGroups are targeted
+
+A prop will die if its name AND group matches.
+
+Examples:
+```
+PROPDIE
+PROPDIE|*
+PROPDIE|*|*
+```
+All three are equal: All Props will die.
+
+`PROPDIE|Red*,GreenApple`<br />
+All props with a name beginning with "Red" (RedApple, RedTomato, ...) and additionally the "GreenApple" will die
+
+`PROPDIE|*|1,2`<br />
+All props that are rezzed with the group number 1 or 2 will die.
+
+_NOTE: Please keep in mind that props rezzed with the group number 0 will also die whenever the default NC or a NC with an ANIM command is read._
 
 [TOP](NC Contents)
 
@@ -195,7 +241,11 @@ Defines the menu prompt
 
 ### PLUGINCOMMAND
 The syntax is as follows:
-* `PLUGINCOMMAND|commandName|linkMessageNumber`
+* `PLUGINCOMMAND|commandName|linkMessageNumber[|propFlag]`
+
+`commandName`: the command you want to define
+`linkMessageNumber`: the number you want to use
+`propFlag`: if set to 1 the command will also relayed to props
 
 Defines a new NC command. Should be used inside the `.init` NC only.
 
