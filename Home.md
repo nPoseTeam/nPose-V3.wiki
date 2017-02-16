@@ -18,6 +18,8 @@ All documentation here applies to the latest version of nPose 3.0 and beyond.
 * an API for user defined commands
 * moved the facials and the LAYER_POSE code into a separate plugin
 * improved the code for Animation SYNC
+* new/modified commands PROP and PROPDIE for use with the prop script V1.00
+* improved Adjuster and Adjuster reporting
 
 ### Can I upgrade my existing objects from nPose 2 to nPose 3 by simply exchange the scripts?
 No. We provide an tool called `UpdateTool nPose 2 to nPose 3` that should help you with the upgrade process. 

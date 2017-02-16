@@ -3,7 +3,7 @@ There are several key words that nPose is looking for when processing lines with
 * [SCHMO](#schmo-and-schmoe)
 * [SCHMOE](#schmo-and-schmoe)
 * [PROP](#prop-prop-script-v010)
-* [PROPDIE](#propdie-prop-script-v010)
+* [PROPDIE](#propdie-prop-script-v100)
 * [LINKMSG](#linkmsg)
 * [PAUSE](#pause)
 * [SATMSG](#satmsg)
