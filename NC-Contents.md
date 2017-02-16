@@ -110,8 +110,8 @@ This command works only if you use the prop script V1.00 or newer.
 The syntax is as follows:
 * `PROPDIE[|propNamesList[|propGroupsList]]`
 
-propNamesList: a comma separated list of names. You may use the asterisk as a wildcard. If you don't provide a propNamesList, all props are targeted
-propGroupsList: a comma separated list of group numbers. If you don't provide a propNamesList, all propGroups are targeted
+`propNamesList`: a comma separated list of names. You may use the asterisk as a wildcard. If you don't provide a propNamesList, all props are targeted<br />
+`propGroupsList`: a comma separated list of group numbers. If you don't provide a propGroupsList, all propGroups are targeted
 
 A prop will die if its name AND group matches.
 
