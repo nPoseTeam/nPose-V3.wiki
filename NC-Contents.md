@@ -53,7 +53,7 @@ This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMO
 
 _NOTES:_  
     THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILT USING THE KEYWORD 'ANIM'.  
-    To use facial animations you need the `nPose Facial/Layering Plugin`._
+    To use facial animations you need the `nPose Facial/Layering Plugin`.
 
  The syntax is as follows:
 *  `SCHMO|seat#|animation|<0,0,0>|<0,0,0>[|facial|[seat name]]`
