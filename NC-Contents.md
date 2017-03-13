@@ -35,13 +35,13 @@ The animation name must match the name of the animation in the Contents tab of t
 
 Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
 
-Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations  Call them by name.  Multiple facials can be called by separating them with the tilde "~".  To add a facial expression without a seat name, simply add it after the rotation vector as follows:
+__To use facial animations you need the `nPose Facial/Layering Plugin`.__ Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".  To add a facial expression without a seat name, simply add it after the rotation vector as follows:
 * `ANIM|animationName|<0,0,0>|<0,0,0>|facial`
 
 To add a seat name but no facial, the seat name is expected to follow facial expression in this line and must be written as follows:
 * `ANIM|animationName|<0,0,0>|<0,0,0>||seat name`
 
-_NOTE:  The facials and seat names are optional.  They do not have to be included for the rest to work._
+_NOTE: The facials and seat names are optional. They do not have to be included for the rest to work._
 
 If the core sees only one line in the notecard, it will setup nPose to have only one seat and handle only one seated Avatar.  Any additional Avatars who attempt to sit will be booted off.  To allow for more seats and thus more Avatars to sit, add additional ANIM lines to the notecard with their own set of information.
 
@@ -51,7 +51,9 @@ If the core sees only one line in the notecard, it will setup nPose to have only
 ### SCHMO AND SCHMOE
 This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMOE) without affecting any of the other sitters.
 
-_NOTE:  THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILT USING THE KEYWORD 'ANIM'._
+_NOTES:_  
+    THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILT USING THE KEYWORD 'ANIM'.  
+    To use facial animations you need the `nPose Facial/Layering Plugin`._
 
  The syntax is as follows:
 *  `SCHMO|seat#|animation|<0,0,0>|<0,0,0>[|facial|[seat name]]`
@@ -155,6 +157,8 @@ This pause is more of a global pause and will halt nPose execution of the remain
 [TOP](NC Contents)
 
 ### SATMSG
+**You need the `nPose SAT-NOTSAT Plugin` for this to work**
+
 The syntax is as follows:
 * `SATMSG|arbNum|message[|id[|seat#]]`
 
@@ -167,6 +171,8 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 [TOP](NC Contents)
 
 ### NOTSATMSG
+**You need the `nPose SAT-NOTSAT Plugin` for this to work**
+
 The syntax is as follows:
 * `NOTSATMSG|arbNum|message[|id[|seat#]]`
 
