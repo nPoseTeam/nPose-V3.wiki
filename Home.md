@@ -3,14 +3,14 @@ All documentation here applies to the latest version of nPose 3.0 and beyond.
 
 ### What is new in nPose 3?
 * uses only one notecard type: `SET`. The `BTN` and `DEFAULT` Notecards are no longer necessary (and are marked as deprecated)
-* you can define your own text in the menu prompt. See [MENUPROMT](NC Contents#menuprompt)
-* Button Names may contain non-ASCII characters (workaround for the LL restriction) see [NC Names](NC Names#base64-encoded-string)
-* Button Names may contain comments (usable for Button sorting (and more)) see [NC Names](NC Names#comments)
-* Button Names / Button Permissions may contain macros (shortcuts) see [NC Names](NC Names#macros)
+* you can define your own text in the menu prompt. See [MENUPROMT](NC-Contents#menuprompt)
+* Button Names may contain non-ASCII characters (workaround for the LL restriction) see [NC Names](NC-Names#base64-encoded-string)
+* Button Names may contain comments (usable for Button sorting (and more)) see [NC Names](NC-Names#comments)
+* Button Names / Button Permissions may contain macros (shortcuts) see [NC Names](NC-Names#macros)
 * No need for a "-" sign at the end of the Button name
-* a new notecard called `.init` that will run once after a script reset (to set initial values) see [NC Names](NC Names#init-nc)
+* a new notecard called `.init` that will run once after a script reset (to set initial values) see [NC Names](NC-Names#init-nc)
 * an API for (Menu-)Plugins TODO:DESCRIPTION
-* some new commands: [DEFAULTCARD](NC Contents#defaultcard), [OPTION](NC Contents#option), [UDPBOOL](NC Contents#udpbool), [UDPLIST](NC Contents#udplist), [MACRO](NC Contents#macro), [PLUGINMENU](NC Contents#pluginmenu), [MENUPROMPT](NC Contents#menuprompt), [PLUGINCOMMAND](NC Contents#plugincommand)
+* some new commands: [DEFAULTCARD](NC-Contents#defaultcard), [OPTION](NC-Contents#option), [UDPBOOL](NC-Contents#udpbool), [UDPLIST](NC-Contents#udplist), [MACRO](NC-Contents#macro), [PLUGINMENU](NC-Contents#pluginmenu), [MENUPROMPT](NC-Contents#menuprompt), [PLUGINCOMMAND](NC-Contents#plugincommand)
 * a revamped changeSeat/unsit dialog (implemented as menu plugin) with some options like grouping, changing only to not occupied seats and more
 * removed the code for the admin menu (you may use the provided Utility NCs to build your own)
 * rewritten `nPose SAT-NOTSAT handler`. It may be used to send some other generic events in addition to the (NOT)SATMSGs.
