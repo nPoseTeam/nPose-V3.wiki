@@ -46,7 +46,7 @@ _NOTE: The facials and seat names are optional. They do not have to be included 
 If the core sees only one line in the notecard, it will setup nPose to have only one seat and handle only one seated Avatar.  Any additional Avatars who attempt to sit will be booted off.  To allow for more seats and thus more Avatars to sit, add additional ANIM lines to the notecard with their own set of information.
 
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### SCHMO AND SCHMOE
 This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMOE) without affecting any of the other sitters.
@@ -71,7 +71,7 @@ Since this function only replaces seats and does not add them there should be a 
 *  When multiple SCHMO lines are in the same notecard, only the menu user's seats will change.
 *  When multiple SCHMOE lines are in the same notecard, all these seats will change.
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### PROP (prop script <=V0.10)
 This command works only for the prop script v0.10 and older.
@@ -105,7 +105,7 @@ The syntax is written this way to indicate that groupNumber and also quiet are o
 _NOTE: For nPose control of props, props must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner._
 
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### PROPDIE (prop script >=V1.00)
 This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.
@@ -133,7 +133,7 @@ All props that are rezzed with the group number 1 or 2 will die.
 
 _NOTE: Please keep in mind that props rezzed with the group number 0 will also die whenever the default NC or a NC with an ANIM command is read._
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### LINKMSG
 The syntax is as follows:
@@ -146,7 +146,7 @@ LINKMSG lines execute as soon as they are processed from the notecard and the li
 The optional %AVKEY% is used when a specific command needs to know who touched the menu.  This will grab the menu toucher's key and pass it along with the message.  
 The optional 'pauseTime' is specifically intended for use when a prop is rezzed and that prop needs time to rez and get scripts up and running before nPose sends a message to the prop (such as temp attach commands).  No other functions within the notecard will be delayed if this LINKMSG is the last line in the notecard.
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### PAUSE
 The syntax is as follow:
@@ -154,7 +154,7 @@ The syntax is as follow:
 
 This pause is more of a global pause and will halt nPose execution of the remaining items within the notecard for the duration of the pauseTime.
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### SATMSG
 **You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) for this to work**
@@ -168,7 +168,7 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 1. Place the SATMSG just below the ANIM line that the SATMSG should be associated with.  There is no need to use the 'optional' seat# this way.
 2. Add the 'optional' seat# at the end of the SATMSG line.  This will tell nPose which seat to associate the SATMSG with.  If SATMSG lines are needed with SCHMOE/SCHMO lines, the 'optional' seat# becomes 'required'. If the 'optional' seat# is used, they can be placed in any order within the notecard.
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### NOTSATMSG
 **You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) for this to work**
@@ -190,9 +190,9 @@ pluginMenuParameters: plugin specific parameters for menu creation
 
 pluginActionParameters: plugin specific parameters for the action
 
-__If you want nPose to not remenu, please use the command `PLUGINMENU|void`. (In previous versions of nPose, this had to be done by adding a "-" sign at the end of the button name)__
+_If you want nPose to not remenu, please use the command `PLUGINMENU|void`. (In previous versions of nPose, this had to be done by adding a "-" sign at the end of the button name)_
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### DEFAULTCARD
 The syntax is as follows:
@@ -200,7 +200,7 @@ The syntax is as follows:
 
 Use this command to define the default notecard. If it is set inside the .init notecard, the default nc will be run after a script reset. If you set the global option 2default=1, then the default notecard also runs when all sitters stand up (or the menu tiemes out)
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### OPTION
 The syntax is as follows:
@@ -208,7 +208,7 @@ The syntax is as follows:
 
 Use this in the .init notecard to set the [Global Options](Setting Global Options).
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### UDPBOOL, UDPLIST
 The syntax is as follows:
@@ -217,7 +217,7 @@ The syntax is as follows:
 
 Defines a UDP (user defined permission)
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### MACRO
 The syntax is as follows:
@@ -237,7 +237,7 @@ MENUPLUGIN|nPose_changeSeat|@passenger
 ```
 (and here we use the macro as a parameter for the nPose_changeSeat plugin)
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### MENUPROMPT
 The syntax is as follows:
@@ -245,7 +245,7 @@ The syntax is as follows:
 
 Defines the menu prompt
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
 
 ### PLUGINCOMMAND
 The syntax is as follows:
@@ -257,4 +257,4 @@ The syntax is as follows:
 
 Defines a new NC command. Should be used inside the `.init` NC only.
 
-[TOP](NC Contents)
+[TOP](NC-Contents)
