@@ -1,7 +1,7 @@
 ## `.init` NC
-This NC will be read and executed once after a script reset. Here you can define initial values (like global options) for your object. It should contain at least the [DEFAULTCARD](NC Contents#defaultcard) command. You have to reset your scripts if you make changes to the cards content.
+This NC will be read and executed once after a script reset. Here you can define initial values (like global options) for your object. It should contain at least the [DEFAULTCARD](NC-Contents#defaultcard) command. You have to reset your scripts if you make changes to the cards content.
 
-##Menu NCs
+## Menu NCs
 ### Definitions
 [[images/NCNames.png]]
 
@@ -13,7 +13,7 @@ Prefix: always `SET`
 
 Button Names: whatever you want. Example: `SET:Female:sitting` will create a Button (Submenu) `Female`. Inside the `Female` Submenu you will find a Button `sitting`
 
-Permissions: If you use permissions you can hide buttons in special cases. See [[Button Permissions]]
+Permissions: If you use permissions you can hide buttons in special cases. See [[Button-Permissions]]
 
 ### special strings
 Note: special strings can't be nested.
