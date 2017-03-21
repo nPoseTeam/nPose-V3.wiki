@@ -13,12 +13,12 @@ All documentation here applies to the latest version of nPose 3.0 and beyond.
 * some new commands: [DEFAULTCARD](NC-Contents#defaultcard), [OPTION](NC-Contents#option), [UDPBOOL](NC-Contents#udpbool), [UDPLIST](NC-Contents#udplist), [MACRO](NC-Contents#macro), [PLUGINMENU](NC-Contents#pluginmenu), [MENUPROMPT](NC-Contents#menuprompt), [PLUGINCOMMAND](NC-Contents#plugincommand)
 * a revamped changeSeat/unsit dialog (implemented as menu plugin) with some options like grouping, changing only to not occupied seats and more
 * removed the code for the admin menu (you may use the provided Utility NCs to build your own)
-* rewritten `nPose SAT-NOTSAT handler`. It may be used to send some other generic events in addition to the (NOT)SATMSGs.
+* rewritten [nPose SAT-NOTSAT plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin). It may be used to send some other generic events in addition to the (NOT)SATMSGs.
 * a few more tweaks in the representation of a menu
 * an API for user defined commands
-* moved the facials and the LAYER_POSE code into a separate plugin
+* moved the facials and the LAYER_POSE code into a [separate plugin](https://github.com/nPoseTeam/nPose-Facial-Layering-Plugin)
 * improved the code for Animation SYNC
-* new/modified commands PROP and PROPDIE for use with the prop script V1.00
+* new/modified commands [PROP](NC-Contents#prop-prop-script-v100) and [PROPDIE](NC-Contents#propdie-prop-script-v100) for use with the prop script V1.00
 * improved Adjuster and Adjuster reporting
 
 ### Can I upgrade my existing objects from nPose 2 to nPose 3 by simply exchange the scripts?
