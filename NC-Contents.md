@@ -190,7 +190,7 @@ pluginMenuParameters: plugin specific parameters for menu creation
 
 pluginActionParameters: plugin specific parameters for the action
 
-**If you want nPose to not remenu, please use the command `PLUGINMENU|void`. (In previous versions of nPose, this had to be done by adding a "-" sign at the end of the button name)**
+__If you want nPose to not remenu, please use the command `PLUGINMENU|void`. (In previous versions of nPose, this had to be done by adding a "-" sign at the end of the button name)__
 
 [TOP](NC Contents)
 
