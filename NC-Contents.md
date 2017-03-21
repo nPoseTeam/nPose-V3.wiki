@@ -90,7 +90,7 @@ The syntax for explicit die command:
 The optional 'quiet' prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move (new in V2.01).
 
 ### PROP (prop script >=V1.00)
-This command works only if you use the prop script V1.00 or newer.
+This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.
 The syntax is as follows:
 * `PROP|propName|<0,0,0>|<0,0,0>[|groupNumber|[quiet]]`
 
@@ -108,7 +108,7 @@ _NOTE: For nPose control of props, props must have the prop plugin within their 
 [TOP](NC Contents)
 
 ### PROPDIE (prop script >=V1.00)
-This command works only if you use the prop script V1.00 or newer.
+This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.
 The syntax is as follows:
 * `PROPDIE[|propNamesList[|propGroupsList]]`
 
@@ -157,7 +157,7 @@ This pause is more of a global pause and will halt nPose execution of the remain
 [TOP](NC Contents)
 
 ### SATMSG
-**You need the `nPose SAT-NOTSAT Plugin` for this to work**
+**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) for this to work**
 
 The syntax is as follows:
 * `SATMSG|arbNum|message[|id[|seat#]]`
@@ -171,7 +171,7 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 [TOP](NC Contents)
 
 ### NOTSATMSG
-**You need the `nPose SAT-NOTSAT Plugin` for this to work**
+**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) for this to work**
 
 The syntax is as follows:
 * `NOTSATMSG|arbNum|message[|id[|seat#]]`
@@ -189,6 +189,8 @@ pluginName: the unique name of the plugin. Build in plugins are: npose_changesea
 pluginMenuParameters: plugin specific parameters for menu creation
 
 pluginActionParameters: plugin specific parameters for the action
+
+**If you want nPose to not remenu, please use the command `PLUGINMENU|void`. (In previous versions of nPose, this had to be done by adding a "-" sign at the end of the button name)**
 
 [TOP](NC Contents)
 
