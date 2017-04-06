@@ -7,7 +7,6 @@ To make the most simple object animate an Avatar when seated, rez this object in
 * script: nPose Dialog
 * script: nPose Menu
 * script: nPose NC Reader
-* script: nPose SAT-NOTSAT handler
 * script: nPose Slave
 * notecard: SET:Utilities:Admin:Adjust
 * notecard: SET:Utilities:Admin:PosDump
