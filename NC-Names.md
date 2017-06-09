@@ -7,7 +7,7 @@ This NC will be read and executed once after a script reset. Here you can define
 
 NC Name: is the name of the NC in the object inventory. It consists of the path and optional permissions.
 
-Path: the first part of the NC Name. It consists of a prefix and one or more Button Names separated by a `:`
+Path: the first part of the NC Name. It consists of a prefix and one or more Button Names separated by a `:`. The path has to be unique. You must not use 2 NCs with the same path.
 
 Prefix: always `SET`
 
