@@ -215,7 +215,7 @@ The syntax is as follows:
 * `UDPBOOL|udpName=udpValue[|udpName=udpValue[|...]]`
 * `UDPLIST|udpName=udpValue[|udpName=udpValue[|...]]`
 
-Defines a UDP (user defined permission)
+Defines a UDP (user defined permission)  
 Notice: Due a bug UDPLIST is not working in nPose V3.00
 
 [TOP](NC-Contents)
