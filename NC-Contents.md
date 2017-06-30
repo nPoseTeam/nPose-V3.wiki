@@ -15,7 +15,7 @@ There are several key words that nPose is looking for when processing lines with
 * [UDPLIST](#udpbool-udplist)
 * [MACRO](#macro)
 * [MENUPROMT](#menuprompt)
-* [PLUGINCOMMAND](#PLUGINCOMMAND)
+* [PLUGINCOMMAND](#plugincommand)
 
 Key words are always all capital letters.
 
