@@ -1,20 +1,30 @@
 There are several key words that nPose is looking for when processing lines within a notecard.  These key words are as follows:
+
+Animations
 * [ANIM](#anim)
 * [SCHMO](#schmo-and-schmoe)
 * [SCHMOE](#schmo-and-schmoe)
+
+Props
 * [PROP](#prop-prop-script-v010)
 * [PROPDIE](#propdie-prop-script-v100)
-* [LINKMSG](#linkmsg)
-* [PAUSE](#pause)
+
+Events
 * [SATMSG](#satmsg)
 * [NOTSATMSG](#notsatmsg)
-* [PULGINMENU](#pluginmenu)
+
+Other
 * [DEFAULTCARD](#defaultcard)
+* [MENUPROMT](#menuprompt)
 * [OPTION](#option)
+* [PLUGINMENU](#pluginmenu)
+
+Other (Advanced)
+* [LINKMSG](#linkmsg)
+* [PAUSE](#pause)
 * [UDPBOOL](#udpbool-udplist)
 * [UDPLIST](#udpbool-udplist)
 * [MACRO](#macro)
-* [MENUPROMT](#menuprompt)
 * [PLUGINCOMMAND](#plugincommand)
 
 Key words are always all capital letters.
@@ -198,7 +208,7 @@ _If you want nPose to not remenu, please use the command `PLUGINMENU|void`. (In 
 The syntax is as follows:
 * `DEFAULTCARD|ncName`
 
-Use this command to define the default notecard. If it is set inside the .init notecard, the default nc will be run after a script reset. If you set the global option 2default=1, then the default notecard also runs when all sitters stand up (or the menu tiemes out)
+Use this command to define the default notecard. If it is set inside the .init notecard, the default nc will be run after a script reset. If you set the global option 2default=1, then the default notecard also runs when all sitters stand up (or the menu times out)
 
 [TOP](NC-Contents)
 
@@ -206,7 +216,7 @@ Use this command to define the default notecard. If it is set inside the .init n
 The syntax is as follows:
 * `OPTION|optionName=optionValue[|optionName=optionValue[|...]]`
 
-Use this in the .init notecard to set the [Global Options](Setting Global Options).
+Use this in the .init notecard to set the [Global Options](Setting-Global-Options).
 
 [TOP](NC-Contents)
 
@@ -244,7 +254,9 @@ MENUPLUGIN|nPose_changeSeat|@passenger
 The syntax is as follows:
 * `MENUPROMPT|theText`
 
-Defines the menu prompt
+Defines the menu prompt.
+
+_Note: only use one `MENUPROMPT` line inside a NC. Permissions can not be used for the `MENUPROMT` command._
 
 [TOP](NC-Contents)
 
