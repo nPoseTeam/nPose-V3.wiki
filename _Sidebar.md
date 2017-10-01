@@ -11,6 +11,7 @@
 * Reference
   * [[Setting Global Options]]
   * [[NC Contents]]
+  * [[Placeholders]]
   * [[Utility Notecards]]
   * [[Menu System]]
     * [[NC Names]]
