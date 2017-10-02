@@ -6,10 +6,13 @@ Animations
 * [SCHMOE](#schmo-and-schmoe)
 
 Props
-* [PROP](#prop-prop-script-v010)
-* [PROPDIE](#propdie-prop-script-v100)
+* [PROP](#prop)
+* [PROPDIE](#propdie)
 
 Events
+* [ON_SIT](#on_sit)
+* [ON_UNSIT](#on_unsit)
+* [ON_TIMER](#on_timer)
 * [SATMSG](#satmsg)
 * [NOTSATMSG](#notsatmsg)
 
@@ -17,6 +20,7 @@ Other
 * [DEFAULTCARD](#defaultcard)
 * [MENUPROMT](#menuprompt)
 * [OPTION](#option)
+* [DOCARD](#docard)
 * [PLUGINMENU](#pluginmenu)
 
 Other (Advanced)
@@ -84,6 +88,7 @@ Since this function only replaces seats and does not add them there should be a 
 [TOP](NC-Contents)
 
 ### PROP (prop script <=V0.10)
+**Deprecated: use the prop script >=V1.00**  
 This command works only for the prop script v0.10 and older.
 The syntax is as follows:
 * `PROP|propName|<0,0,0>|<0,0,0>[|explicit|[quiet]]`
@@ -99,8 +104,8 @@ The syntax for explicit die command:
 
 The optional 'quiet' prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move (new in V2.01).
 
-### PROP (prop script >=V1.00)
-This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.
+### PROP
+**This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
 The syntax is as follows:
 * `PROP|propName|<0,0,0>|<0,0,0>[|groupNumber|[quiet]]`
 
@@ -117,8 +122,8 @@ _NOTE: For nPose control of props, props must have the prop plugin within their 
 
 [TOP](NC-Contents)
 
-### PROPDIE (prop script >=V1.00)
-This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.
+### PROPDIE
+**This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
 The syntax is as follows:
 * `PROPDIE[|propNamesList[|propGroupsList]]`
 
@@ -166,7 +171,48 @@ This pause is more of a global pause and will halt nPose execution of the remain
 
 [TOP](NC-Contents)
 
+### ON_SIT
+**You need nPose V3.10 or higher for this to work**  
+**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+
+The syntax is as follow:
+* `ON_SIT|seatNumber|command`
+
+Example:
+`ON_SIT|1|PROP|propName|<0,0,0>|<0,0,0>` rezzes the prop propName if someone sits on a particular seat.
+
+_Note: This works like the old SATMSG but has an improved, more flexible syntax._
+
+[TOP](NC-Contents)
+
+### ON_UNSIT
+**You need nPose V3.10 or higher for this to work**  
+**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+
+The syntax is as follow:
+* `ON_UNSIT|seatNumber|command`
+
+Example:
+`ON_UNSIT|1|PROPDIE` removes all props if someone leaves a particular seat.
+
+_Note: This works like the old NOTSATMSG but has an improved, more flexible syntax._
+
+[TOP](NC-Contents)
+
+### ON_TIMER
+**You need nPose V3.10 or higher for this to work**  
+**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+
+The syntax is as follow:
+* `ON_TIMER|(float)seconds|command`
+
+Example:
+`ON_TIMER|5.5|LINKMSG|5000|The timer triggered after 5.5 seconds` sents a LINKMSG 5.5 seconds after the timer started.
+
+[TOP](NC-Contents)
+
 ### SATMSG
+**Deprecated: Use ON_SIT instead**  
 **You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) for this to work**
 
 The syntax is as follows:
@@ -181,6 +227,7 @@ There are now two ways to associate a particular SATMSG with a particular seat.
 [TOP](NC-Contents)
 
 ### NOTSATMSG
+**Deprecated: Use ON_UNSIT instead**  
 **You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) for this to work**
 
 The syntax is as follows:
@@ -219,6 +266,18 @@ The syntax is as follows:
 Use this in the .init notecard to set the [Global Options](Setting-Global-Options).
 
 [TOP](NC-Contents)
+
+### DOCARD
+**You need nPose V3.10 or higher for this to work**  
+The syntax is as follows:
+* `DOCARD|cardName`
+
+Loads and executes a notecard after the current card is finished.
+
+Example: `DOCARD|SET:sit1`
+
+[TOP](NC-Contents)
+
 
 ### UDPBOOL, UDPLIST
 The syntax is as follows:
