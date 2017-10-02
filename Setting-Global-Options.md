@@ -1,18 +1,20 @@
 There are some options to set up how nPose will react in certain situations.  These Options are mostly global settings and once they are set will rarely need to be changed for a specific nPose build.  The list of nPose options are here below:
 
-| Option                             | Setting          | Default | Description |
-|------------------------------------|----------------  |---------|-------------|
-|[2default](#2default)               | bool: 0/1        | 0       | Change to default pose when all sitters stand or menu times out |
-|[menuOnSit](#menuonsit)             | bool: 0/1        | 0       | Menu pops up automatically for each sitter when they first sit|
-|[facialExp](#facialexp)             | bool: 0/1        | 1       | Global on/off of facials for all sitters |
-|[menuDist](#menudist)               | float: meters    | 30.0    | Maximum distance from the nPose build click for menu is allowed |
-|[useDisplayNames](#usedisplaynames) | bool: 0/1        | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
-|[adjustRefRoot](#adjustrefroot)     | bool: 0/1        | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
-|[quietAdjusters](#quietadjusters)   | bool: 0/1        | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
-|[enableEvents](#enableevents)       | integer: Mask    | 0       | See script `nPose SAT-NOTSAT Handler` |
-|[dialogTimeout](dialogtimeout)      | integer: seconds | 120     | If a menu user is not sitting on the nPose Object, the Menu will timeout after the specified number of seconds |
-|[dialogBackward] (dialogbackward)   | bool: 0/1        | 0       | enables a backward button inside a multi paged menu
-
+| Option                             | min Version | Setting          | Default | Description |
+| ---------------------------------- | ----------- | ---------------- | ------- | ----------- |
+|[2default](#2default)               | 0.xx?       | bool: 0/1        | 0       | Change to default pose when all sitters stand or menu times out |
+|[menuOnSit](#menuonsit)             | 0.xx?       | bool: 0/1        | 0       | Menu pops up automatically for each sitter when they first sit|
+|[facialExp](#facialexp)             | 0.xx?       | bool: 0/1        | 1       | Global on/off of facials for all sitters |
+|[menuDist](#menudist)               | 2.00?       | float: meters    | 30.0    | Maximum distance from the nPose build click for menu is allowed |
+|[useDisplayNames](#usedisplaynames) | 3.00        | bool: 0/1        | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
+|[adjustRefRoot](#adjustrefroot)     | 3.00        | bool: 0/1        | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
+|[quietAdjusters](#quietadjusters)   | 3.00        | bool: 0/1        | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
+|[enableEvents](#enableevents)       | 3.00        | integer: Mask    | 0       | See script `nPose SAT-NOTSAT Handler` |
+|[dialogTimeout](#dialogtimeout)      | 3.00        | integer: seconds | 120     | If a menu user is not sitting on the nPose Object, the Menu will timeout after the specified number of seconds |
+|[dialogBackward](#dialogbackward)    | 3.00        | bool: 0/1        | 0       | enables a backward button inside a multi paged menu
+|autoLanguage                         | 3.10        | bool: 0/1        | 1       | enables the automatic language selection. Disable it for language debugging purposes
+|defaultLanguagePrefix                | 3.10        | string           | SET     | for debugging purposes you may set it to a 2 letter language code
+|[seatAssignList](#seatassignlist)    | 3.10        | list of CSV      | a       | with this list you can define which seat a new sitter gets
 
 Syntax for Options:
 `OPTION|option=value[|option=value]`
@@ -50,4 +52,13 @@ Like the above option, quietAdjusters option is one of those options I think is 
 
 ### dialogTimeout:
 
-### dialogBackward
+### dialogBackward:
+
+### seatAssignList:
+A comma separate list consisting of integer values (seat numbers) and one character keywords.
+- `a` means ascending
+- `d` means descending
+- `r` means random
+- any integer is a seat number
+
+If someone want to sit on a nPose object (without numbered seats), nPose descides on which seat the new sitter is placed. By default new sitters are placed on the free seat with the lowest seat number. If you set `seatAssignList=d` a new sitter will be placed on the free seat with the highest seat number. If you set `seatAssignList=r` a seat will be randomly choosen. You can also add more values to the list, for example `seatAssignList=1,5,r` which means: If seat 1 is free then place a new sitter on seat 1, if not then try seat 5. If seat 5 is also occupied then choose a ramdom seat.
