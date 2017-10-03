@@ -1,31 +1,31 @@
 There are several key words that nPose is looking for when processing lines within a notecard.  These key words are as follows:
 
 ## Animations
-| command                     | required nPose Version | additional requirements | remarks |
-| --------------------------- | ---------------------- | ----------------------- | ------- |
+| command                     | required nPose Version |
+| --------------------------- | ---------------------- |
 | [ANIM](#anim)               | 0.xx - ∞ |
 | [SCHMO](#schmo-and-schmoe)  | 2.00 - ∞ |
 | [SCHMOE](#schmo-and-schmoe) | 2.00 - ∞ |
 
 ## Props
-| command                     | required nPose Version | additional requirements | remarks |
-| --------------------------- | ---------------------- | ----------------------- | ------- |
+| command                     | required nPose Version | additional requirements |
+| --------------------------- | ---------------------- | ----------------------- |
 | [PROP](#prop)               | 3.00 - ∞               | [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 - ∞
 | [PROPDIE](#propdie)         | 3.00 - ∞               | [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 - ∞
 | ~~[PROP](#prop-prop-script-v010)~~ (oldSyntax) | 0.xx? - 3.19 | [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V0.xx - V0.99
 
 ## Events
-| command                     | required nPose Version | additional requirements | remarks |
-| --------------------------- | ---------------------- | ----------------------- | ------- |
+| command                     | required nPose Version | additional requirements |
+| --------------------------- | ---------------------- | ----------------------- |
 | [ON_SIT](#on_sit)           | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
 | [ON_UNSIT](#on_unsit)       | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
 | [ON_TIMER](#on_timer)       | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
-| ~~[SATMSG](#satmsg)~~       | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 | use ON_SIT instead
-| ~~[NOTSATMSG](#notsatmsg)~~ | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 | use ON_UNSIT instead
+| ~~[SATMSG](#satmsg)~~       | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 |
+| ~~[NOTSATMSG](#notsatmsg)~~ | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 |
 
 ## Other
-| command                     | required nPose Version | additional requirements | remarks |
-| --------------------------- | ---------------------- | ----------------------- | ------- |
+| command                     | required nPose Version |
+| --------------------------- | ---------------------- |
 | [DEFAULTCARD](#defaultcard) | 3.00 - ∞ |
 | [MENUPROMT](#menuprompt)    | 3.00 - ∞ |
 | [OPTION](#option)           | 3.00 - ∞ |
@@ -33,14 +33,14 @@ There are several key words that nPose is looking for when processing lines with
 | [PLUGINMENU](#pluginmenu)   | 3.00 - ∞ |
 
 ## Other (Advanced)
-| command                     | required nPose Version | additional requirements | remarks |
-| --------------------------- | ---------------------- | ----------------------- | ------- |
-| [LINKMSG](#linkmsg)         | 0.xx? - ∞
-| [PAUSE](#pause)             | 2.00 - ∞
-| [UDPBOOL](#udpbool-udplist) | 3.00 - ∞
-| [UDPLIST](#udpbool-udplist) | 3.10 - ∞
-| [MACRO](#macro)             | 3.00 - ∞
-| [PLUGINCOMMAND](#plugincommand) | 3.00 - ∞
+| command                         | required nPose Version |
+| ------------------------------- | ---------------------- |
+| [LINKMSG](#linkmsg)             | 0.xx? - ∞ |
+| [PAUSE](#pause)                 | 2.00 - ∞  |
+| [UDPBOOL](#udpbool-udplist)     | 3.00 - ∞  |
+| [UDPLIST](#udpbool-udplist)     | 3.10 - ∞  |
+| [MACRO](#macro)                 | 3.00 - ∞  |
+| [PLUGINCOMMAND](#plugincommand) | 3.00 - ∞  |
 
 Key words are always all capital letters.
 
