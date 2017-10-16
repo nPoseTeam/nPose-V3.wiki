@@ -18,10 +18,12 @@
     * [[Button Permissions]]
     * [[User Defined Permission]]
       * [[UDP Register]]
+    * [[Multi Language Menus]]
   * [[Known plugins]]
 
 * Changelogs
   * [nPose V3.00](Changelog-nPose-V3.00)
+  * [nPose V3.10](Changelog-nPose-V3.10)
 
 * Internals
 	* [Known LinkMessage numbers](https://github.com/nPoseTeam/nPose-V3/blob/master/Tools/UniversalLinkMessageListener(nPose).lsl)
