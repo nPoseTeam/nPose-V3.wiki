@@ -14,7 +14,7 @@ Changelog nPose V3.10
   `ON_TIMER|2.5|LINKMSG|123456|Timer triggered after 2.5 seconds`
 - marked `SATMSG` and `NOTSATMSG` as deprecated, please use `ON_SIT` and `ON_UNSIT` instead
 - added "command permissions (conditions)" to all NC commands (but `MENUPROMPT`). Currently this is very limited (because of the LSL memory restrictions), it only checks for a single integer value. Maybe it could be extended at some time to become as powerful as the button permissions.  
-  Example: `PROP{1}|propName ...` or `ONSIT{1}|....` are only executed if the menu user is sitting on seat number 1.  
+  Example: `PROP{1}|propName ...` or `ON_SIT{1}|....` are only executed if the menu user is sitting on seat number 1.  
   This should also "fix" the issue [#15](../../issues/15).
 - added: [global Option](Setting-Global-Options): `SeatAssignList`=commaSeperatedList of seatnumbers and/or a char. You can define which seat is assigned to a new sitter. Meaning of the characters: `a`=ascending, `d`=descending, `r`=random.  
   Default: `SeatAssignList=a` (a new sitter will get the lowest available seat number).  
