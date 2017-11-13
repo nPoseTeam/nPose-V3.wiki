@@ -15,13 +15,14 @@ There are several key words that nPose is looking for when processing lines with
 | ~~[PROP](#prop-prop-script-v010)~~ (oldSyntax) | 0.xx? - 3.19 | [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V0.xx - V0.99
 
 ## Events
-| command                     | required nPose Version | additional requirements |
-| --------------------------- | ---------------------- | ----------------------- |
-| [ON_SIT](#on_sit)           | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
-| [ON_UNSIT](#on_unsit)       | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
-| [ON_TIMER](#on_timer)       | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
-| ~~[SATMSG](#satmsg)~~       | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 |
-| ~~[NOTSATMSG](#notsatmsg)~~ | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 |
+| command                       | required nPose Version | additional requirements |
+| ----------------------------- | ---------------------- | ----------------------- |
+| [ON_SIT](#on_sit)             | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
+| [ON_UNSIT](#on_unsit)         | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
+| [TIMER](#timer)               | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
+| [TIMER_REMOVE](#timer_remove) | 3.10 - ∞               | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 - ∞
+| ~~[SATMSG](#satmsg)~~         | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 |
+| ~~[NOTSATMSG](#notsatmsg)~~   | 0.xx? - 3.29           | [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V0.xx? - V3.29 |
 
 ## Other
 | command                     | required nPose Version |
@@ -192,7 +193,8 @@ The syntax is as follow:
 Example:
 `ON_SIT|1|PROP|propName|<0,0,0>|<0,0,0>` rezzes the prop propName if someone sits on a particular seat.
 
-_Note: This works like the old SATMSG but has an improved, more flexible syntax._
+_Note: This works like the old SATMSG but has an improved, more flexible syntax._  
+_Note: If you use `ANIM` and `ON_SIT` commands in one notecard make sure to write the `ON_SIT` commands somewhere AFTER the corresponding `ANIM` command._
 
 [TOP](NC-Contents)
 
@@ -206,21 +208,54 @@ The syntax is as follow:
 Example:
 `ON_UNSIT|1|PROPDIE` removes all props if someone leaves a particular seat.
 
-_Note: This works like the old NOTSATMSG but has an improved, more flexible syntax._
+_Note: This works like the old NOTSATMSG but has an improved, more flexible syntax._  
+_Note: If you use `ANIM` and `ON_UNSIT` commands in one notecard make sure to write the `ON_UNSIT` commands somewhere AFTER the corresponding `ANIM` command._
 
 [TOP](NC-Contents)
 
-### ON_TIMER
+### TIMER
+**You need nPose V3.10 or higher for this to work**  
+**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+
+The syntax is as follow:  
+* `TIMER|[(string)timerName]|(csv list)seconds|command`
+
+`timerName`: case insensitive, user defined name, can be empty. More than one timer with the same name is valid. Choose a name if you want to be able to remove the timer with `TIMER_REMOVE`.  
+`seconds`: you may supply multiple comma separated float values. Special: you may also supply a "r" followed by 2 float values to create a random value between the first and the second float value.  
+`command`: the command string  
+
+Example:  
+`TIMER|myTimer|5.5|LINKMSG|5000|The timer triggered after 5.5 seconds`  
+sents a LINKMSG 5.5 seconds after the timer started.  
+`TIMER|myTimer|r,300,600|LINKMSG|5000|Triggered`  
+Triggers at a random time between 5 and 10 minutes.  
+`TIMER|myTimer|300,600,r,300,600|LINKMSG|5000|Triggered`  
+Triggers at a random time between 5 and 10 minutes. Triggers also after 5 minutes and after 10 minutes.
+
+[TOP](NC-Contents)
+
+### TIMER_REMOVE
 **You need nPose V3.10 or higher for this to work**  
 **You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
 
 The syntax is as follow:
-* `ON_TIMER|(float)seconds|command`
+* `TIMER_REMOVE[|(csv list)Names]`
 
-Example:
-`ON_TIMER|5.5|LINKMSG|5000|The timer triggered after 5.5 seconds` sents a LINKMSG 5.5 seconds after the timer started.
+`Names`: a list of comma separated, case insensitive timer names which should be removed. A wildcard `*` is allowed at the end of each name.
+If you do not provide the NameList or the NameList contains the name `*` then all timers will be removed.
+
+Example:  
+`TIMER_REMOVE`  
+`TIMER_REMOVE|*`  
+`TIMER_REMOVE|whatever,*`  
+this commands will remove all timers
+
+`TIMER_REMOVE|redApple` : removes the timer with the name "redApple"  
+`TIMER_REMOVE|redApple, green*` : removes the timer with the name "redApple" and also all timers with a name beginning with "green"
+
 
 [TOP](NC-Contents)
+
 
 ### SATMSG
 **Deprecated: Use ON_SIT instead**  

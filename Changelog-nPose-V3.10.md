@@ -8,10 +8,10 @@ Changelog nPose V3.10
 - added: `%ROTATION%` [placeholder](Placeholders): is filled with the current object rotation quarternion (mainly to be used with the Prim Params Editor Plugin)
 - added: `%AVSEAT%` [placeholder](Placeholders), is filled with the current menu users seat number
 - added: (scripting) linkmessage receiver DO; num=220, str=gets parsed and executed like NC content (Use the NC_CONTENT_SEPARATOR "%&§" for multiple lines), key=whatever you want
-- added: support for the new [commands](NC-Contents): `ON_SIT`, `ON_UNSIT`, `ON_TIMER` (you will need the [nPose SAT/NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher to use the commands).  
+- added: support for the new [commands](NC-Contents): `ON_SIT`, `ON_UNSIT`, `TIMER`, `TIMER_REMOVE` (you will need the [nPose SAT/NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher to use the commands).  
   Example:  
   `ON_SIT|1|PROP|propname ....`  
-  `ON_TIMER|2.5|LINKMSG|123456|Timer triggered after 2.5 seconds`
+  `TIMER|myTimer|2.5|LINKMSG|123456|Timer triggered after 2.5 seconds`
 - marked `SATMSG` and `NOTSATMSG` as deprecated, please use `ON_SIT` and `ON_UNSIT` instead
 - added "command permissions (conditions)" to all NC commands (but `MENUPROMPT`). Currently this is very limited (because of the LSL memory restrictions), it only checks for a single integer value. Maybe it could be extended at some time to become as powerful as the button permissions.  
   Example: `PROP{1}|propName ...` or `ON_SIT{1}|....` are only executed if the menu user is sitting on seat number 1.  
@@ -22,3 +22,4 @@ Changelog nPose V3.10
 - optimized memory consumption and execution speed of some core parts
 - added: new [command](NC-Contents) `DOCARD|cardName`. This will load and execute the NC with the name cardName AFTER the current card is processed
 - added: new [command](NC-Contents) `OPTIONS`, which is the same as the command `OPTION`. (Added because I always write it wrong)
+- added: some compatibility patches for OpenSimulator
