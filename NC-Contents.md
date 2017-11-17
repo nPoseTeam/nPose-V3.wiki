@@ -174,6 +174,7 @@ The optional %AVKEY% is used when a specific command needs to know who touched t
 The optional 'pauseTime' is specifically intended for use when a prop is rezzed and that prop needs time to rez and get scripts up and running before nPose sends a message to the prop (such as temp attach commands).
 
 _Note: Try hard to not use the 'pauseTime' (it is evil), use the [TIMER](#timer) command instead._
+
 [TOP](NC-Contents)
 
 ### PAUSE
