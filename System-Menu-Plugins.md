@@ -1,11 +1,11 @@
 nPose contains some (menu)plugins that are already built in and can be called from within a NC with the command PLUGINMENU or via a custom script with linkMessages. These are:
 
-| Plugin name (to be used with PLUGINMENU) |
-| ---------------------------------------- |
-| [npose_unsit](#npose_unsit)              |
-| [npose_changeseat](#npose_changeseat)    |
+| Plugin name (to be used with PLUGINMENU) |   |
+| ---------------------------------------- | - |
+| [npose_unsit](#npose_unsit)              |   |
+| [npose_changeseat](#npose_changeseat)    |   |
+| [npose_pickseat](#npose_pickseat)        |   |
 | npose_offset        | Shows a menu with with buttons to be used to adjust your offset. |
-| npose_pickseat      | Is interaly used by npose_unsit and npose_changeseat. You may want to use it, if you need more options than npose_unsit or npose_changeseat offer |
 | npose_menu          | Advanced: use this to inject buttons into another menu plugin |
 
 
@@ -24,22 +24,22 @@ Shows a menu with with buttons for the seats and moves you to the seat if you cl
 See [filter](#filter)
 
 ## npose_pickseat
-Shows a menu with with buttons for seats.
+Is interaly used by npose_unsit and npose_changeseat. You may want to use it, if you need more options than npose_unsit or npose_changeseat offer.
 
 `PLUGINMENU|npose_pickseat[|menuParams[|actionParam]]`
 
 `menuParams` is a comma separated list with can contain multiple parameters  
 
-| parameter number |     |
-| ---------------- | --- |
+| parameter number |   |
+| ---------------- | - |
 | 0 | [filter](#filter) | 
-| 1 | highlight |
-| 2 | text to show |
+| 1 | highlight: Can be a seat number or a avatar uuid. Surrounds the corresponding button with ⚫ |
+| 2 | text to show: Can be used to set the prompt of the dialog box. |
 
 `actionParam` can be:
  - the string `changeseat` to behave like `npose_changeseat`
  - the string `unsit` to behave like `npose_unsit`
- - an integer value to send a linkMessage with the given number, the string `slotNumber|avatarUuid` and the menuUserUuid as key
+ - an integer value to send a linkMessage with the given number, the string `seatNumber|avatarUuid` and the menuUserUuid as key
 
  ## Filter
  A filter is used to include or remove some buttons from the `npose_unsit`, `npose_changeseat` or `npose_pickseat` menu
