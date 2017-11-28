@@ -20,7 +20,7 @@
       * [[UDP Register]]
     * [[Multi Language Menus]]
   * [[System Menu Plugins]]
-  * [[Known plugins]]
+  * [Known plugins](https://github.com/topics/npose-plugin)
 
 * Changelogs
   * [nPose V3.00](Changelog-nPose-V3.00)
