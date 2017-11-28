@@ -19,6 +19,7 @@
     * [[User Defined Permission]]
       * [[UDP Register]]
     * [[Multi Language Menus]]
+  * [[System Menu Plugins]]
   * [[Known plugins]]
 
 * Changelogs

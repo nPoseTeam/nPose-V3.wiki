@@ -1,4 +1,4 @@
-TODO:@Leona:Rewrite this
+# nPose V3.10 and above
 
 User Defined Permissions (UDP) is an extension of the [[Button Permissions]], which allows all scripts to register their own button permissions which are than handled by the menu script.
 To do so, the menu have to know 3 things:
@@ -7,19 +7,26 @@ To do so, the menu have to know 3 things:
 2. the Type of the UDP
 3. the Value of the UDP
 
-These three have to be send as a Comma Separated List to the menu script with the corresponding link Message:
-
+LSL example UDPBOOL:
 ```lsl
-integer USER_PERMISSION_UPDATE = -806;
+integer UDPBOOL -804
 string UDP_NAME="*** the name ***";
-string UDP_TYPE="*** the type ***";
-string udpValue="*** the value ***"; //must not contain a ","
-llMessageLinked(LINK_SET, USER_PERMISSION_UPDATE, llList2CSV([UDP_NAME, UDP_TYPE, udpValue]), NULL_KEY);
+string udpValue="*** the value ***"; //must not contain a "," or "|"
+llMessageLinked(LINK_SET, UDPBOOL, llDumpList2String([UDP_NAME + "=" + udpValue], "|"), NULL_KEY);
 ```
+
+LSL example UDPLIST:
+```lsl
+integer UDPLIST -805
+string UDP_NAME="*** the name ***";
+string udpValue="*** the value ***"; //must not contain a "," or "|"
+llMessageLinked(LINK_SET, UDPLIST, llDumpList2String([UDP_NAME + "=" + udpValue], "|"), NULL_KEY);
+```
+
 Every time the `udpValue` changes, this linkMessage has to be send.
 
 Syntax of the string part of the linkmessage:  
-`UDP_NAME1, UDP_TYPE1, udpValue1[, UDP_NAME2, UDP_TYPE2, udpValue2[, ...]]`
+`UDP_NAME1=udpValue1[|UDP_NAME2=udpValue2[| ...]]`
 
 ## UDP Name
 The name is chosen by you. It has to be unique. Therefore we maintain a list with registered UDP names ([[UDP Register]]).
