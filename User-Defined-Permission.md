@@ -26,7 +26,6 @@ Using this type allows you to simply switch on/off menu buttons.
 The `list` type expects a list of Avatar UUIDs (concentrated into a string) as the `udpValue`. You may use any seperator except "," and "|" and "=". If the UUID of the Avatar using the menu is inside this "list", the corresponding UDP is evaluated as `TRUE` (the button is shown).
 
 ## Examples
-There are two example scripts inside the nPose plugins folder:
 
 ### `nPose DayNight Plugin`
 This shows you the use of the `bool` type. You may also find it here:  
