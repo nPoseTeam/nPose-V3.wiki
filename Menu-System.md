@@ -19,6 +19,6 @@ nPose will not process empty lines and specifically lines beginning with the has
 IMPORTANT: PLEASE REMEMBER THAT ANY NOTECARDS NOT LISTED IN THE '.Change Menu Order' NOTECARD WILL NOT BE SHOWN IN YOUR MENU.
 
 ### Extra Notes
-There are cases where it does not make sense for some sitters to see specific menu buttons.  The nPose system allows us to limit who can see and use these specific buttons by using [Button Permissions](Button Permissions).
+There are cases where it does not make sense for some sitters to see specific menu buttons.  The nPose system allows us to limit who can see and use these specific buttons by using [Button Permissions](https://github.com/nPoseTeam/nPose-V3/wiki/Button-Permissions).
 
 
