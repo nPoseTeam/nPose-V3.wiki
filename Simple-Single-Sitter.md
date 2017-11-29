@@ -23,7 +23,7 @@ One more item is needed to complete the nPose object and allow an Avatar to sit 
 
 `ANIM|meditation|<0.0, 0.0, 0.0>|<0.0, 0.0, 0.0>`
 
-Save this notecard and reset the scripts so that nPose scripts will read the .init notecard and load the SET:DEFAULT.
+Save this notecard and reset the scripts so that nPose scripts will read the .init notecard and load the SET:DEFAULT.  See more about the .init notecard [Here](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Names).
 
 Now this object will be functional and anyone can sit this object.
 
