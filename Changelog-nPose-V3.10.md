@@ -7,7 +7,7 @@ Changelog nPose V3.10
 - marked `SATMSG` and `NOTSATMSG` as deprecated, please use `ON_SIT` and `ON_UNSIT` instead
 - added: (experimental)(plain) multilanguage support for menus (see [[Multi Language Menus]])
 - added: [global Options](Setting-Global-Options) `autoLanguage=1` and `defaultLanguagePrefix=SET` for debugging purposes.
-- added "command permissions (conditions)" to all NC commands (but `MENUPROMPT`). Currently this is very limited (because of the LSL memory restrictions), it only checks for a single integer value. Maybe it could be extended at some time to become as powerful as the button permissions.  
+- added "command permissions (conditions)" to all NC commands (but `MENUPROMPT`). Currently this is very limited (because of the LSL memory restrictions), it only checks for a integer value. Maybe it could be extended at some time to become as powerful as the button permissions.  
   Example: `PROP{1}|propName ...` or `ON_SIT{1}|....` are only executed if the menu user is sitting on seat number 1.  
   This should also "fix" the issue [#15](../../issues/15).
 - added: new [command](NC-Contents) `DOCARD|cardName`. This will load and execute the NC with the name cardName AFTER the current card is processed
