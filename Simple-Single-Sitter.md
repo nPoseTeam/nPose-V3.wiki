@@ -30,7 +30,7 @@ Save this notecard and reset the scripts so that nPose scripts will read the .in
 
 Now this object will be functional and anyone can sit this object.
 
-To discover what nPose is now capable of, click for menu and see a button named "DEFAULT" derived from the notecard name we just added the line above in.  We also see the "Utilities" button derived from the notecards we originally added to the object contents.
+To discover what nPose is now capable of, click for menu and see a button named "DEFAULTCARD" derived from the notecard name we just added the line above in.  We also see the "Utilities" button derived from the notecards we originally added to the object contents.
 
 It is possible that the position of our Avatar is correct but not likely.  The following notes will tell you how to adjust the position and rotation of the seated Avatar:
 * Click the nPose object for menu.
