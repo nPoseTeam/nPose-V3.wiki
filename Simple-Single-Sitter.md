@@ -12,7 +12,7 @@ To make the most simple object animate an Avatar when seated, rez this object in
 * script: nPose NC Reader
 * script: nPose Slave
 * notecard: .init
-* notecard: SET:DEFAULT
+* notecard: SET:DEFAULTCARD
 * notecard: SET:Utilities:Admin:Adjust
 * notecard: SET:Utilities:Admin:PosDump
 * notecard: SET:Utilities:Admin:StopAdjust
@@ -22,11 +22,11 @@ Once this is done the object will function with a menu.  Click the object and a 
 
 Pick a single animation from your inventory to be used to animate a sitter and add it to the contents of the object.  For the purpose of this document, I will use the animation named "meditation".  If you don't have this animation, any that you have in your inventory will work.
 
-One more item is needed to complete the nPose object and allow an Avatar to sit and use "meditate".  Open the SET:DEFAULT notecard and add a line to tell nPose which animation and where to position our Avatar:
+One more item is needed to complete the nPose object and allow an Avatar to sit and use "meditate".  Open the SET:DEFAULTCARD notecard and add a line to tell nPose which animation and where to position our Avatar:
 
 `ANIM|meditation|<0.0, 0.0, 0.0>|<0.0, 0.0, 0.0>`
 
-Save this notecard and reset the scripts so that nPose scripts will read the .init notecard and load the SET:DEFAULT.  See more about the .init notecard [Here](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Names).
+Save this notecard and reset the scripts so that nPose scripts will read the .init notecard and load the SET:DEFAULTCARD.  See more about the .init notecard [Here](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Names).
 
 Now this object will be functional and anyone can sit this object.
 
@@ -38,9 +38,9 @@ It is possible that the position of our Avatar is correct but not likely.  The f
 * Select "Admin" from the menu which appears next on your viewer screen.
 * Select "Adjust" from the menu which appears next on your viewer screen.
 
-An Adjuster will be rezzed right where you are seated.  Edit and move this adjuster to the position which best suits your needs.  The Avatar seated on the nPose object will move to match the new position and information will be sent to your local chat which will look like the line we added to the SET:DEFAULT notecard.  Each time the Adjuster is moved, a new line of information will be sent to local.
+An Adjuster will be rezzed right where you are seated.  Edit and move this adjuster to the position which best suits your needs.  The Avatar seated on the nPose object will move to match the new position and information will be sent to your local chat which will look like the line we added to the SET:DEFAULTCARD notecard.  Each time the Adjuster is moved, a new line of information will be sent to local.
 
-When the seated Avatar is in a position that suits your needs, copy the last line from local and replace the line in the SET:DEFAULT notecard for permanent adjustments to be used.
+When the seated Avatar is in a position that suits your needs, copy the last line from local and replace the line in the SET:DEFAULTCARD notecard for permanent adjustments to be used.
 
 This completes the nPose setup for a single sitter who is animated with "meditation" animation.
 
