@@ -49,7 +49,7 @@ _NOTE:  FOR NOTES OR ANNOTATIONS WITHIN THE NOTECARD, BEST PRACTICE IS TO BEGIN 
 
 ### ANIM
 * `ANIM is a key word used by nPose to let it know this line contains seat definition information.`
-* `When nPose sees this key work it will delete all existing seat defines from memory and start over with the new lines to rebuild the seat defines.`
+* `When nPose sees this key word it will delete all existing seat defines from memory and start over with the new lines to rebuild the seat defines.`
 * `ANIM is the only key word which nPose uses to create seats in memory.`
 * `One ANIM line within a card will define one seat being seat 1.`
 * `Two ANIM lines within a card will define two seats, the first line being seat 1, and the second line being seat 2.  etc.`
@@ -82,6 +82,7 @@ If the core sees only one line in the notecard, it will setup nPose to have only
 
 ### SCHMO AND SCHMOE
 This changes the animation of a single sitter (SCHMO) or group of sitters (SCHMOE) without affecting any of the other sitters.
+SCHMO/SCHMOE lines cannot build a seat, they can only modify existing seat defines.  This allows us to selectively modify seat defines while not modifying all.  We are required to tell nPose which seat each lines is intended to modify.
 
 _NOTES:_  
     THIS DOES NOT BUILD A POSE SET, IT ONLY CHANGES A POSE SET ALREADY BUILT USING THE KEYWORD 'ANIM'.  
