@@ -48,6 +48,12 @@ Key words are always all capital letters.
 _NOTE:  FOR NOTES OR ANNOTATIONS WITHIN THE NOTECARD, BEST PRACTICE IS TO BEGIN THESE LINES WITH THE POUND SIGN (#).
 
 ### ANIM
+* `ANIM is a key word used by nPose to let it know this line contains seat definition information.`
+* `When nPose sees this key work it will delete all existing seat defines from memory and start over with the new lines to rebuild the seat defines.`
+* `ANIM is the only key word which nPose uses to create seats in memory.`
+* `One ANIM line within a card will define one seat being seat 1.`
+* `Two ANIM lines within a card will define two seats, the first line being seat 1, and the second line being seat 2.  etc.`
+
 The syntax is as follows:
 * `ANIM|animationName|<0,0,0>|<0,0,0>[|facial[|seat name]]`
 
