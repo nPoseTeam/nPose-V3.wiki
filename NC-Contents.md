@@ -131,7 +131,7 @@ The syntax is as follows:
 `propName`: string, the name of the object you want to rez.<br />
 `propPosition`: vector, position is an offset referenced from the prim that the core script is in. The position vector can be anywhere within a sim the owner has permissions to build.<br />
 `propRotation`: vector (euler, degrees), rotation is an offset referenced from the prim that the core script is in.<br />
-`groupNumber`: integer (0-63), default: 0, a freely chosen number. specialty: Props with the groupNumber 0 will die whenever the default NC or a NC with an ANIM command is read.<br />
+`groupNumber`: integer (0-15), default: 0, a freely chosen number. specialty: Props with the groupNumber 0 will die whenever the default NC or a NC with an ANIM command is read.<br />
 `quiet`: string, prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move.<br />
  
 The syntax is written this way to indicate that groupNumber and also quiet are optional.
