@@ -19,8 +19,6 @@ UDP within this list will not be registered.
 | owner           | built-in |
 | group           | built-in |
 | seated          | built-in |
-| #.empty | built-in.  test if a seat# is empty |
-| MS# | built-in.  test if a seat# has Male Sitter |
 | occupied        | internal use |
 | ownseat         | internal use |
 | @*              | used for macros |
