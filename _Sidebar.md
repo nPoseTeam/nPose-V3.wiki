@@ -4,7 +4,7 @@
 * Getting started
   * [[Simple Single Sitter]]
     * [[Adding Couples Sitters]]
-    * [[Adding SCHMO]]
+    * [[Adding Multiple Singles]]
   * [[Adjusting Poses]]
   * [Starter Videos (outdated)](http://docs.npose.org/en/latest/getting-started.html)
 
@@ -25,6 +25,7 @@
 * Changelogs
   * [nPose V3.00](Changelog-nPose-V3.00)
   * [nPose V3.10](Changelog-nPose-V3.10)
+  * [nPose V4.00](Changelog-nPose-V4.00)
 
 * Internals
 	* [Known LinkMessage numbers](https://github.com/nPoseTeam/nPose-V3/blob/master/Tools/UniversalLinkMessageListener(nPose).lsl)

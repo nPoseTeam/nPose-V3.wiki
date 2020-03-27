@@ -1,5 +1,7 @@
 For each button inside the menu a button permission can be set. The permission is coded to the end of a NC name and is surrounded by `{}`. It contains KEYWORDS and OPERATORS.
 
+- *Please NOTE that button permissions have been extended to allow full usage for all nPose notecard KEYWORDS.  We can call this Line Permissions when used inside notecards.*
+
 ## OPERATORS (listed in order of their precedence)
 
 | Operator | Description         |
