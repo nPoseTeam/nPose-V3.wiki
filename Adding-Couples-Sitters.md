@@ -1,7 +1,7 @@
 Adding a second seat to the nPose object is very simple.  Follow these instructions:
 * In the contents of the nPose object, edit the .init notecard.
 * Change the SEAT_INIT line to read `SEAT_INIT|2` so that nPose can now handle 2 sitters.
-* In the contents of the nPose object, edit the SET:DEFAULT notecard.
+* In the contents of the nPose object, edit the SET:DEFAULTCARD notecard.
 * Add a second line to this notecard similar to the first.
 `  ANIM|meditation|<0.0, 0.0, 0.0>|<0.0, 0.0, 0.0>`
 * Save this notecard and it's ready for adjusting.
